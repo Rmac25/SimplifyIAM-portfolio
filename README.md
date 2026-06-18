@@ -1,7 +1,7 @@
 # SimplifyIAM-portfolio
 IAM implementation portfolio - SimplifyIAM Live IAM Cohort
 SimplifyIAM IAM Implementation Portfolio
-Cohort: SimplifyIAM Live Cohort 1 Name: [Roy Mcdonald] LinkedIn: [https://linkedin.com/in/roy-mcdonald](url) Completed: July 2026
+Cohort: SimplifyIAM Live Cohort 1 Name: Roy Mcdonald LinkedIn: [https://linkedin.com/in/roy-mcdonald](url) Completed: July 2026
 
 
 What I Built
